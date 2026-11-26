@@ -1,0 +1,643 @@
+state_clean,district_clean,Yield_Tonne_Hectare
+Andaman and Nicobar Islands,Nicobars,2.925
+Andaman and Nicobar Islands,North and middle andaman,2.78
+Andaman and Nicobar Islands,South andamans,2.93
+Andhra Pradesh,Alluri sitharama raju,2.99
+Andhra Pradesh,Anakapalli,3.14
+Andhra Pradesh,Anantapur,2.785
+Andhra Pradesh,Annamayya,3.25
+Andhra Pradesh,Bapatla,4.14
+Andhra Pradesh,Chittoor,2.91
+Andhra Pradesh,East godavari,2.89
+Andhra Pradesh,Eluru,4.03
+Andhra Pradesh,Guntur,3.39
+Andhra Pradesh,Kadapa,2.715
+Andhra Pradesh,Kakinada,3.17
+Andhra Pradesh,Konaseema,3.08
+Andhra Pradesh,Krishna,3.315
+Andhra Pradesh,Kurnool,3.315
+Andhra Pradesh,Nandyal,3.88
+Andhra Pradesh,Ntr,3.91
+Andhra Pradesh,Palnadu,3.75
+Andhra Pradesh,Parvathipuram manyam,3.32
+Andhra Pradesh,Prakasam,3.365
+Andhra Pradesh,Spsr nellore,3.525
+Andhra Pradesh,Sri sathya sai,2.59
+Andhra Pradesh,Srikakulam,2.16
+Andhra Pradesh,Tirupati,3.89
+Andhra Pradesh,Visakhapatanam,1.685
+Andhra Pradesh,Vizianagaram,2.395
+Andhra Pradesh,West godavari,3.0599999999999996
+Arunachal Pradesh,Anjaw,0.84
+Arunachal Pradesh,Changlang,1.9699999999999998
+Arunachal Pradesh,Dibang valley,0.94
+Arunachal Pradesh,East kameng,1.125
+Arunachal Pradesh,East siang,1.68
+Arunachal Pradesh,Kamle,2.23
+Arunachal Pradesh,Kra daadi,1.9649999999999999
+Arunachal Pradesh,Kurung kumey,1.4
+Arunachal Pradesh,Leparada,1.645
+Arunachal Pradesh,Lohit,1.73
+Arunachal Pradesh,Longding,1.65
+Arunachal Pradesh,Lower dibang valley,1.32
+Arunachal Pradesh,Lower siang,1.56
+Arunachal Pradesh,Lower subansiri,1.24
+Arunachal Pradesh,Namsai,2.27
+Arunachal Pradesh,Pakke kessang,1.355
+Arunachal Pradesh,Papum pare,1.65
+Arunachal Pradesh,Shi yomi,1.65
+Arunachal Pradesh,Siang,2.16
+Arunachal Pradesh,Tawang,1.3450000000000002
+Arunachal Pradesh,Tirap,0.87
+Arunachal Pradesh,Upper siang,1.255
+Arunachal Pradesh,Upper subansiri,1.38
+Arunachal Pradesh,West kameng,1.02
+Arunachal Pradesh,West siang,1.065
+Bihar,Araria,1.31
+Bihar,Aurangabad,1.25
+Bihar,Banka,1.75
+Bihar,Begusarai,1.57
+Bihar,Bhagalpur,1.27
+Bihar,Bhojpur,1.3
+Bihar,Darbhanga,1.03
+Bihar,Gaya,1.71
+Bihar,Gopalganj,1.35
+Bihar,Jamui,1.67
+Bihar,Jehanabad,1.33
+Bihar,Kaimur (bhabua),1.15
+Bihar,Katihar,1.03
+Bihar,Khagaria,0.81
+Bihar,Kishanganj,1.05
+Bihar,Madhepura,1.35
+Bihar,Madhubani,1.35
+Bihar,Munger,1.67
+Bihar,Muzaffarpur,1.15
+Bihar,Nawada,1.24
+Bihar,Pashchim champaran,2.1
+Bihar,Patna,1.24
+Bihar,Purbi champaran,1.57
+Bihar,Purnia,1.79
+Bihar,Rohtas,1.45
+Bihar,Saharsa,1.67
+Bihar,Samastipur,1.27
+Bihar,Saran,1.22
+Bihar,Sheohar,1.29
+Bihar,Sitamarhi,1.48
+Bihar,Siwan,1.22
+Bihar,Supaul,1.25
+Bihar,Vaishali,1.63
+Chandigarh,Chandigarh,5.0
+Chhattisgarh,Balod,1.96
+Chhattisgarh,Baloda bazar,1.65
+Chhattisgarh,Balrampur,1.76
+Chhattisgarh,Bastar,1.44
+Chhattisgarh,Bemetara,1.72
+Chhattisgarh,Bijapur,1.5350000000000001
+Chhattisgarh,Bilaspur,1.58
+Chhattisgarh,Dantewada,1.31
+Chhattisgarh,Dhamtari,2.01
+Chhattisgarh,Durg,1.62
+Chhattisgarh,Gariyaband,1.65
+Chhattisgarh,Gaurella-pendra-marwahi,2.25
+Chhattisgarh,Janjgir-champa,2.2
+Chhattisgarh,Jashpur,1.13
+Chhattisgarh,Kabirdham,1.15
+Chhattisgarh,Kanker,1.59
+Chhattisgarh,Khairgarh chhuikhadan gandai,1.93
+Chhattisgarh,Kondagaon,1.495
+Chhattisgarh,Korba,1.2
+Chhattisgarh,Korea,1.35
+Chhattisgarh,Mahasamund,1.43
+Chhattisgarh,Manendragarh chirimiri bharatpur,1.48
+Chhattisgarh,Mohla manpur ambagarh chouki,1.89
+Chhattisgarh,Mungeli,2.105
+Chhattisgarh,Narayanpur,1.455
+Chhattisgarh,Raigarh,1.33
+Chhattisgarh,Raipur,1.49
+Chhattisgarh,Rajnandgaon,1.37
+Chhattisgarh,Sakti,3.03
+Chhattisgarh,Sarangarh bilaigarh,2.49
+Chhattisgarh,Sukma,1.77
+Chhattisgarh,Surajpur,1.5950000000000002
+Chhattisgarh,Surguja,1.29
+Dadra and Nagar Haveli,Dadra and Nagar Haveli,2.005
+Daman and Diu,Daman,1.27
+Delhi,Delhi_Total,2.87
+Goa,North goa,2.81
+Goa,South goa,2.585
+Gujarat,Ahmadabad,2.15
+Gujarat,Amreli,1.0
+Gujarat,Anand,2.4749999999999996
+Gujarat,Aravalli,2.36
+Gujarat,Banas kantha,1.17
+Gujarat,Bharuch,1.58
+Gujarat,Bhavnagar,2.0
+Gujarat,Botad,2.4
+Gujarat,Chhotaudepur,1.4
+Gujarat,Dang,1.49
+Gujarat,Dohad,0.94
+Gujarat,Gandhinagar,2.31
+Gujarat,Gir somnath,1.9
+Gujarat,Junagadh,2.5
+Gujarat,Kheda,2.38
+Gujarat,Mahesana,2.19
+Gujarat,Mahisagar,1.62
+Gujarat,Morbi,1.6
+Gujarat,Narmada,0.835
+Gujarat,Navsari,2.505
+Gujarat,Panch mahals,0.99
+Gujarat,Rajkot,1.95
+Gujarat,Sabar kantha,2.22
+Gujarat,Surat,2.12
+Gujarat,Surendranagar,1.865
+Gujarat,Tapi,2.61
+Gujarat,Vadodara,1.26
+Gujarat,Valsad,2.11
+Haryana,Ambala,3.54
+Haryana,Bhiwani,2.285
+Haryana,Charki dadri,2.2649999999999997
+Haryana,Faridabad,2.65
+Haryana,Fatehabad,3.935
+Haryana,Gurgaon,2.83
+Haryana,Hisar,2.54
+Haryana,Jhajjar,2.165
+Haryana,Jind,2.63
+Haryana,Kaithal,3.0700000000000003
+Haryana,Karnal,3.125
+Haryana,Kurukshetra,3.77
+Haryana,Mewat,2.74
+Haryana,Palwal,2.72
+Haryana,Panchkula,2.8899999999999997
+Haryana,Panipat,2.56
+Haryana,Rewari,2.885
+Haryana,Rohtak,1.94
+Haryana,Sirsa,3.36
+Haryana,Sonipat,2.425
+Haryana,Yamunanagar,3.5599999999999996
+Himachal Pradesh,Bilaspur,2.08
+Himachal Pradesh,Chamba,1.32
+Himachal Pradesh,Hamirpur,1.43
+Himachal Pradesh,Kangra,1.51
+Himachal Pradesh,Kinnaur,1.525
+Himachal Pradesh,Kullu,1.31
+Himachal Pradesh,Mandi,1.42
+Himachal Pradesh,Shimla,0.98
+Himachal Pradesh,Sirmaur,1.3
+Himachal Pradesh,Solan,2.4
+Himachal Pradesh,Una,2.31
+Jammu and Kashmir,Anantnag,2.295
+Jammu and Kashmir,Badgam,2.21
+Jammu and Kashmir,Bandipora,3.05
+Jammu and Kashmir,Baramulla,2.24
+Jammu and Kashmir,Doda,1.285
+Jammu and Kashmir,Ganderbal,2.49
+Jammu and Kashmir,Jammu,1.7650000000000001
+Jammu and Kashmir,Kathua,1.69
+Jammu and Kashmir,Kishtwar,1.335
+Jammu and Kashmir,Kulgam,2.3499999999999996
+Jammu and Kashmir,Kupwara,1.62
+Jammu and Kashmir,Poonch,1.5
+Jammu and Kashmir,Pulwama,2.215
+Jammu and Kashmir,Rajauri,1.48
+Jammu and Kashmir,Ramban,1.315
+Jammu and Kashmir,Reasi,1.1949999999999998
+Jammu and Kashmir,Samba,1.69
+Jammu and Kashmir,Shopian,3.13
+Jammu and Kashmir,Srinagar,2.545
+Jammu and Kashmir,Udhampur,1.15
+Jharkhand,Bokaro,2.5
+Jharkhand,Chatra,3.35
+Jharkhand,Deoghar,3.75
+Jharkhand,Dhanbad,1.99
+Jharkhand,Dumka,2.1
+Jharkhand,East singhbum,3.2
+Jharkhand,Garhwa,2.03
+Jharkhand,Giridih,3.35
+Jharkhand,Godda,1.35
+Jharkhand,Gumla,2.35
+Jharkhand,Hazaribagh,2.53
+Jharkhand,Jamtara,2.275
+Jharkhand,Khunti,2.135
+Jharkhand,Koderma,2.5
+Jharkhand,Latehar,2.275
+Jharkhand,Lohardaga,2.56
+Jharkhand,Pakur,1.87
+Jharkhand,Palamu,1.96
+Jharkhand,Ramgarh,2.53
+Jharkhand,Ranchi,2.4
+Jharkhand,Sahebganj,1.8
+Jharkhand,Saraikela kharsawan,2.375
+Jharkhand,Simdega,2.875
+Jharkhand,West singhbhum,1.8
+Karnataka,Bagalkot,2.835
+Karnataka,Bangalore rural,2.825
+Karnataka,Belgaum,1.855
+Karnataka,Bellary,3.705
+Karnataka,Bengaluru urban,3.065
+Karnataka,Bidar,0.845
+Karnataka,Bijapur,2.75
+Karnataka,Chamarajanagar,3.01
+Karnataka,Chikballapur,2.86
+Karnataka,Chikmagalur,2.455
+Karnataka,Chitradurga,2.255
+Karnataka,Dakshin kannad,2.5549999999999997
+Karnataka,Davangere,3.34
+Karnataka,Dharwad,1.065
+Karnataka,Gadag,2.4
+Karnataka,Gulbarga,2.315
+Karnataka,Hassan,2.4800000000000004
+Karnataka,Haveri,1.67
+Karnataka,Kodagu,2.475
+Karnataka,Kolar,2.175
+Karnataka,Koppal,3.59
+Karnataka,Mandya,3.12
+Karnataka,Mysore,3.06
+Karnataka,Raichur,3.15
+Karnataka,Ramanagara,2.63
+Karnataka,Shimoga,2.4000000000000004
+Karnataka,Tumkur,2.5549999999999997
+Karnataka,Udupi,2.56
+Karnataka,Uttar kannad,1.955
+Karnataka,Vijayanagar,4.07
+Karnataka,Yadgir,2.84
+Madhya Pradesh,Agar malwa,0.765
+Madhya Pradesh,Alirajpur,0.96
+Madhya Pradesh,Anuppur,1.33
+Madhya Pradesh,Ashoknagar,1.6099999999999999
+Madhya Pradesh,Balaghat,1.47
+Madhya Pradesh,Barwani,0.475
+Madhya Pradesh,Betul,1.44
+Madhya Pradesh,Bhind,2.46
+Madhya Pradesh,Bhopal,0.79
+Madhya Pradesh,Burhanpur,1.21
+Madhya Pradesh,Chhatarpur,0.67
+Madhya Pradesh,Chhindwara,1.155
+Madhya Pradesh,Damoh,1.01
+Madhya Pradesh,Datia,1.245
+Madhya Pradesh,Dewas,0.69
+Madhya Pradesh,Dhar,0.62
+Madhya Pradesh,Dindori,1.0699999999999998
+Madhya Pradesh,Guna,1.16
+Madhya Pradesh,Gwalior,2.35
+Madhya Pradesh,Harda,1.46
+Madhya Pradesh,Hoshangabad,1.7400000000000002
+Madhya Pradesh,Indore,0.64
+Madhya Pradesh,Jabalpur,1.145
+Madhya Pradesh,Jhabua,0.63
+Madhya Pradesh,Katni,1.115
+Madhya Pradesh,Khandwa,1.005
+Madhya Pradesh,Khargone,0.64
+Madhya Pradesh,Mandla,0.845
+Madhya Pradesh,Mandsaur,0.5
+Madhya Pradesh,Morena,2.28
+Madhya Pradesh,Narsinghpur,1.3450000000000002
+Madhya Pradesh,Neemuch,0.5
+Madhya Pradesh,Niwari,1.14
+Madhya Pradesh,Panna,0.87
+Madhya Pradesh,Raisen,1.165
+Madhya Pradesh,Rajgarh,0.73
+Madhya Pradesh,Ratlam,0.72
+Madhya Pradesh,Rewa,0.98
+Madhya Pradesh,Sagar,0.62
+Madhya Pradesh,Satna,1.415
+Madhya Pradesh,Sehore,1.12
+Madhya Pradesh,Seoni,1.435
+Madhya Pradesh,Shahdol,1.33
+Madhya Pradesh,Shajapur,0.56
+Madhya Pradesh,Sheopur,2.785
+Madhya Pradesh,Shivpuri,1.345
+Madhya Pradesh,Sidhi,0.9650000000000001
+Madhya Pradesh,Singrauli,2.4699999999999998
+Madhya Pradesh,Tikamgarh,0.55
+Madhya Pradesh,Ujjain,0.635
+Madhya Pradesh,Umaria,1.0
+Madhya Pradesh,Vidisha,0.8
+Maharashtra,Ahilyanagar,0.985
+Maharashtra,Akola,0.62
+Maharashtra,Amravati,0.52
+Maharashtra,Beed,0.45
+Maharashtra,Bhandara,1.55
+Maharashtra,Buldhana,0.8
+Maharashtra,Chandrapur,1.3849999999999998
+Maharashtra,Chhatrapati Sambhajinagar,0.6
+Maharashtra,Dharashiv,0.35
+Maharashtra,Dhule,1.06
+Maharashtra,Gadchiroli,1.34
+Maharashtra,Gondia,1.57
+Maharashtra,Hingoli,0.47
+Maharashtra,Jalgaon,1.0
+Maharashtra,Jalna,0.43
+Maharashtra,Kolhapur,2.7
+Maharashtra,Latur,0.415
+Maharashtra,Nagpur,1.375
+Maharashtra,Nanded,0.595
+Maharashtra,Nandurbar,1.065
+Maharashtra,Nashik,1.27
+Maharashtra,Palghar,2.14
+Maharashtra,Parbhani,0.39
+Maharashtra,Pune,1.39
+Maharashtra,Raigad,2.5149999999999997
+Maharashtra,Ratnagiri,2.8049999999999997
+Maharashtra,Sangli,2.245
+Maharashtra,Satara,1.67
+Maharashtra,Sindhudurg,2.77
+Maharashtra,Solapur,0.29
+Maharashtra,Thane,2.24
+Maharashtra,Wardha,0.67
+Maharashtra,Washim,0.635
+Maharashtra,Yavatmal,0.65
+Manipur,Bishnupur,2.92
+Manipur,Chandel,1.29
+Manipur,Churachandpur,1.61
+Manipur,Imphal east,2.81
+Manipur,Imphal west,3.16
+Manipur,Senapati,1.59
+Manipur,Tamenglong,1.17
+Manipur,Thoubal,2.74
+Manipur,Ukhrul,1.64
+Meghalaya,East garo hills,1.74
+Meghalaya,East jaintia hills,1.57
+Meghalaya,East khasi hills,1.86
+Meghalaya,Ri bhoi,2.55
+Meghalaya,South garo hills,1.16
+Meghalaya,West garo hills,1.54
+Meghalaya,West khasi hills,1.5
+Mizoram,Aizawl,2.1100000000000003
+Mizoram,Champhai,2.1399999999999997
+Mizoram,Hnahthial,1.82
+Mizoram,Khawzawl,1.9
+Mizoram,Kolasib,2.045
+Mizoram,Lawngtlai,2.115
+Mizoram,Lunglei,2.03
+Mizoram,Mamit,2.07
+Mizoram,Saiha,2.08
+Mizoram,Saitual,2.17
+Mizoram,Serchhip,2.275
+Nagaland,Chumoukedima,2.86
+Nagaland,Dimapur,2.29
+Nagaland,Kiphire,2.04
+Nagaland,Kohima,1.975
+Nagaland,Longleng,2.06
+Nagaland,Mokokchung,1.89
+Nagaland,Mon,1.7650000000000001
+Nagaland,Noklak,1.9849999999999999
+Nagaland,Nuiland,3.05
+Nagaland,Peren,2.37
+Nagaland,Phek,2.2350000000000003
+Nagaland,Shamator,2.41
+Nagaland,Tseminyu,2.25
+Nagaland,Tuensang,1.79
+Nagaland,Wokha,1.835
+Nagaland,Zunheboto,1.775
+Odisha,Anugul,1.51
+Odisha,Balangir,1.45
+Odisha,Baleshwar,1.58
+Odisha,Bargarh,1.98
+Odisha,Bhadrak,1.82
+Odisha,Boudh,1.26
+Odisha,Cuttack,1.16
+Odisha,Deogarh,1.31
+Odisha,Dhenkanal,1.84
+Odisha,Gajapati,1.61
+Odisha,Ganjam,1.55
+Odisha,Jagatsinghapur,1.37
+Odisha,Jajapur,1.27
+Odisha,Jharsuguda,1.51
+Odisha,Kalahandi,1.31
+Odisha,Kandhamal,1.47
+Odisha,Kendrapara,1.26
+Odisha,Kendujhar,1.34
+Odisha,Khordha,1.39
+Odisha,Koraput,1.51
+Odisha,Malkangiri,1.09
+Odisha,Mayurbhanj,1.47
+Odisha,Nabarangpur,1.28
+Odisha,Nayagarh,1.59
+Odisha,Nuapada,1.27
+Odisha,Puri,1.22
+Odisha,Rayagada,1.53
+Odisha,Sambalpur,1.77
+Odisha,Sonepur,1.48
+Odisha,Sundargarh,0.98
+Puducherry,Karaikal,2.39
+Puducherry,Mahe,2.0
+Puducherry,Pondicherry,3.03
+Puducherry,Yanam,3.21
+Punjab,Amritsar,2.99
+Punjab,Barnala,4.7
+Punjab,Bathinda,4.275
+Punjab,Faridkot,4.0
+Punjab,Fatehgarh sahib,4.255
+Punjab,Fazilka,3.27
+Punjab,Firozepur,3.925
+Punjab,Gurdaspur,3.1500000000000004
+Punjab,Hoshiarpur,3.46
+Punjab,Jalandhar,3.715
+Punjab,Kapurthala,3.87
+Punjab,Ludhiana,4.4350000000000005
+Punjab,Malerkotla,5.245
+Punjab,Mansa,4.115
+Punjab,Moga,4.484999999999999
+Punjab,Muktsar,3.885
+Punjab,Nawanshahr,3.955
+Punjab,Pathankot,3.07
+Punjab,Patiala,3.95
+Punjab,Rupnagar,3.565
+Punjab,S.a.s nagar,3.51
+Punjab,Sangrur,4.640000000000001
+Punjab,Tarn taran,3.3
+Rajasthan,Ajmer,1.775
+Rajasthan,Alwar,1.85
+Rajasthan,Banswara,0.78
+Rajasthan,Baran,2.45
+Rajasthan,Bharatpur,1.98
+Rajasthan,Bhilwara,1.85
+Rajasthan,Bikaner,1.7000000000000002
+Rajasthan,Bundi,1.93
+Rajasthan,Chittorgarh,1.64
+Rajasthan,Dausa,1.21
+Rajasthan,Dholpur,1.85
+Rajasthan,Dungarpur,0.795
+Rajasthan,Ganganagar,2.7199999999999998
+Rajasthan,Hanumangarh,3.175
+Rajasthan,Jaipur,1.22
+Rajasthan,Jhalawar,1.79
+Rajasthan,Jodhpur,1.2
+Rajasthan,Karauli,1.3
+Rajasthan,Kota,2.4050000000000002
+Rajasthan,Nagaur,3.0
+Rajasthan,Pali,1.29
+Rajasthan,Pratapgarh,2.19
+Rajasthan,Rajsamand,1.85
+Rajasthan,Sawai madhopur,1.85
+Rajasthan,Sirohi,1.67
+Rajasthan,Tonk,1.6
+Rajasthan,Udaipur,0.98
+Sikkim,Gangtok,1.755
+Sikkim,Geyzing,1.865
+Sikkim,Mangan,1.43
+Sikkim,Namchi,1.78
+Sikkim,Pakyong,1.87
+Sikkim,Soreng,1.97
+Tamil Nadu,Ariyalur,3.96
+Tamil Nadu,Coimbatore,3.77
+Tamil Nadu,Cuddalore,3.26
+Tamil Nadu,Dharmapuri,3.74
+Tamil Nadu,Dindigul,4.18
+Tamil Nadu,Erode,4.27
+Tamil Nadu,Kanchipuram,3.64
+Tamil Nadu,Kanniyakumari,4.4
+Tamil Nadu,Karur,3.51
+Tamil Nadu,Krishnagiri,4.07
+Tamil Nadu,Madurai,3.98
+Tamil Nadu,Nagapattinam,2.07
+Tamil Nadu,Namakkal,3.84
+Tamil Nadu,Perambalur,3.23
+Tamil Nadu,Pudukkottai,2.64
+Tamil Nadu,Ramanathapuram,1.645
+Tamil Nadu,Salem,4.06
+Tamil Nadu,Sivaganga,2.04
+Tamil Nadu,Thanjavur,2.93
+Tamil Nadu,The nilgiris,3.57
+Tamil Nadu,Theni,4.3
+Tamil Nadu,Thiruvallur,3.45
+Tamil Nadu,Thiruvarur,2.63
+Tamil Nadu,Thoothukudi,4.19
+Tamil Nadu,Tiruchirappalli,3.94
+Tamil Nadu,Tirunelveli,4.1
+Tamil Nadu,Tiruppur,4.359999999999999
+Tamil Nadu,Tiruvannamalai,3.12
+Tamil Nadu,Vellore,3.54
+Tamil Nadu,Villupuram,3.43
+Tamil Nadu,Virudhunagar,3.22
+Telangana,Adilabad,2.46
+Telangana,Bhadradri,3.28
+Telangana,Hanumakonda,3.44
+Telangana,Hyderabad,2.2
+Telangana,Jagitial,3.61
+Telangana,Jangoan,3.1
+Telangana,Jayashankar,3.21
+Telangana,Jogulamba,2.57
+Telangana,Kamareddy,3.94
+Telangana,Karimnagar,3.2350000000000003
+Telangana,Khammam,2.9050000000000002
+Telangana,Komaram bheem asifabad,2.72
+Telangana,Mahabubabad,3.13
+Telangana,Mahbubnagar,2.45
+Telangana,Mancherial,2.67
+Telangana,Medak,2.835
+Telangana,Medchal,3.65
+Telangana,Mulugu,3.02
+Telangana,Nagarkurnool,2.79
+Telangana,Nalgonda,3.075
+Telangana,Narayanapet,3.17
+Telangana,Nirmal,3.2
+Telangana,Nizamabad,3.53
+Telangana,Peddapalli,3.48
+Telangana,Rajanna,3.6
+Telangana,Rangareddi,2.58
+Telangana,Sangareddy,3.17
+Telangana,Siddipet,3.3
+Telangana,Suryapet,3.37
+Telangana,Vikarabad,2.92
+Telangana,Wanaparthy,3.0
+Telangana,Warangal,2.98
+Telangana,Yadadri,3.37
+The Dadra & Nagar Haveli and Daman and Diu,Dadra and Nagar Haveli,2.075
+The Dadra & Nagar Haveli and Daman and Diu,Daman,1.9449999999999998
+Tripura,Dhalai,1.89
+Tripura,Gomati,1.06
+Tripura,Khowai,1.15
+Tripura,North tripura,2.21
+Tripura,Sepahijala,1.03
+Tripura,South tripura,2.47
+Tripura,Unakoti,1.05
+Tripura,West tripura,2.52
+Uttar Pradesh,Agra,2.31
+Uttar Pradesh,Aligarh,2.175
+Uttar Pradesh,Allahabad,2.25
+Uttar Pradesh,Ambedkar nagar,2.605
+Uttar Pradesh,Amethi,2.41
+Uttar Pradesh,Amroha,2.2199999999999998
+Uttar Pradesh,Auraiya,2.82
+Uttar Pradesh,Azamgarh,2.0599999999999996
+Uttar Pradesh,Baghpat,2.715
+Uttar Pradesh,Bahraich,1.9899999999999998
+Uttar Pradesh,Ballia,1.94
+Uttar Pradesh,Balrampur,2.0
+Uttar Pradesh,Banda,1.42
+Uttar Pradesh,Barabanki,2.4050000000000002
+Uttar Pradesh,Bareilly,2.105
+Uttar Pradesh,Basti,2.13
+Uttar Pradesh,Bijnor,2.5999999999999996
+Uttar Pradesh,Budaun,1.935
+Uttar Pradesh,Bulandshahr,2.395
+Uttar Pradesh,Chandauli,2.775
+Uttar Pradesh,Chitrakoot,1.05
+Uttar Pradesh,Deoria,2.07
+Uttar Pradesh,Etah,2.21
+Uttar Pradesh,Etawah,2.685
+Uttar Pradesh,Faizabad,2.38
+Uttar Pradesh,Farrukhabad,2.28
+Uttar Pradesh,Fatehpur,2.08
+Uttar Pradesh,Firozabad,2.7350000000000003
+Uttar Pradesh,Gautam buddha nagar,2.37
+Uttar Pradesh,Ghaziabad,2.51
+Uttar Pradesh,Ghazipur,2.1799999999999997
+Uttar Pradesh,Gonda,2.145
+Uttar Pradesh,Gorakhpur,1.915
+Uttar Pradesh,Hamirpur,1.31
+Uttar Pradesh,Hapur,2.84
+Uttar Pradesh,Hardoi,2.2199999999999998
+Uttar Pradesh,Hathras,2.13
+Uttar Pradesh,Jalaun,1.115
+Uttar Pradesh,Jaunpur,2.245
+Uttar Pradesh,Jhansi,1.76
+Uttar Pradesh,Kannauj,2.6500000000000004
+Uttar Pradesh,Kanpur dehat,2.55
+Uttar Pradesh,Kanpur nagar,2.26
+Uttar Pradesh,Kasganj,2.545
+Uttar Pradesh,Kaushambi,2.14
+Uttar Pradesh,Kheri,2.5549999999999997
+Uttar Pradesh,Kushi nagar,2.525
+Uttar Pradesh,Lalitpur,0.675
+Uttar Pradesh,Lucknow,2.0199999999999996
+Uttar Pradesh,Maharajganj,2.46
+Uttar Pradesh,Mahoba,1.31
+Uttar Pradesh,Mainpuri,2.505
+Uttar Pradesh,Mathura,2.13
+Uttar Pradesh,Mau,2.045
+Uttar Pradesh,Meerut,2.525
+Uttar Pradesh,Mirzapur,2.1799999999999997
+Uttar Pradesh,Moradabad,2.315
+Uttar Pradesh,Muzaffarnagar,2.51
+Uttar Pradesh,Pilibhit,2.8
+Uttar Pradesh,Pratapgarh,2.1550000000000002
+Uttar Pradesh,Rae bareli,2.165
+Uttar Pradesh,Rampur,2.255
+Uttar Pradesh,Saharanpur,2.38
+Uttar Pradesh,Sambhal,2.56
+Uttar Pradesh,Sant kabeer nagar,2.0599999999999996
+Uttar Pradesh,Sant ravidas nagar,2.295
+Uttar Pradesh,Shahjahanpur,2.615
+Uttar Pradesh,Shamli,2.66
+Uttar Pradesh,Shravasti,1.94
+Uttar Pradesh,Siddharth nagar,2.29
+Uttar Pradesh,Sitapur,2.085
+Uttar Pradesh,Sonbhadra,1.865
+Uttar Pradesh,Sultanpur,2.25
+Uttar Pradesh,Unnao,1.79
+Uttar Pradesh,Varanasi,2.415
+Uttarakhand,Almora,1.115
+Uttarakhand,Bageshwar,1.41
+Uttarakhand,Chamoli,1.3
+Uttarakhand,Champawat,1.28
+Uttarakhand,Dehradun,2.075
+Uttarakhand,Haridwar,2.1950000000000003
+Uttarakhand,Nainital,2.64
+Uttarakhand,Pauri garhwal,1.145
+Uttarakhand,Pithoragarh,1.29
+Uttarakhand,Rudra prayag,1.34
+Uttarakhand,Tehri garhwal,1.5750000000000002
+Uttarakhand,Udam singh nagar,3.065
+Uttarakhand,Uttar kashi,1.64
